@@ -1,0 +1,120 @@
+{
+  "id": "arduino_uno_r3",
+  "name": "Arduino Uno R3 (ATmega328P)",
+  "logic_voltage": 5.0,
+  "pins": {
+    "0": {
+      "capabilities": [
+        "input",
+        "output",
+        "UART"
+      ],
+      "strapping": true,
+      "note": "Hardware UART RX"
+    },
+    "1": {
+      "capabilities": [
+        "input",
+        "output",
+        "UART"
+      ],
+      "strapping": true,
+      "note": "Hardware UART TX"
+    },
+    "2": {
+      "capabilities": [
+        "input",
+        "output",
+        "INT"
+      ]
+    },
+    "3": {
+      "capabilities": [
+        "input",
+        "output",
+        "PWM",
+        "INT"
+      ]
+    },
+    "4": {
+      "capabilities": [
+        "input",
+        "output"
+      ]
+    },
+    "5": {
+      "capabilities": [
+        "input",
+        "output",
+        "PWM"
+      ]
+    },
+    "6": {
+      "capabilities": [
+        "input",
+        "output",
+        "PWM"
+      ]
+    },
+    "9": {
+      "capabilities": [
+        "input",
+        "output",
+        "PWM"
+      ]
+    },
+    "10": {
+      "capabilities": [
+        "input",
+        "output",
+        "PWM",
+        "SPI"
+      ]
+    },
+    "11": {
+      "capabilities": [
+        "input",
+        "output",
+        "PWM",
+        "SPI"
+      ]
+    },
+    "12": {
+      "capabilities": [
+        "input",
+        "output",
+        "SPI"
+      ]
+    },
+    "13": {
+      "capabilities": [
+        "input",
+        "output",
+        "SPI"
+      ]
+    },
+    "A0": {
+      "capabilities": [
+        "input",
+        "output",
+        "ADC"
+      ]
+    },
+    "A4": {
+      "capabilities": [
+        "input",
+        "output",
+        "ADC",
+        "I2C"
+      ]
+    },
+    "A5": {
+      "capabilities": [
+        "input",
+        "output",
+        "ADC",
+        "I2C"
+      ]
+    }
+  }
+}

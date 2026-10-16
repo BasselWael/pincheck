@@ -1,0 +1,88 @@
+{
+  "id": "wemos_d1_mini",
+  "name": "Wemos D1 Mini (ESP8266)",
+  "logic_voltage": 3.3,
+  "pins": {
+    "D0": {
+      "capabilities": [
+        "input",
+        "output"
+      ],
+      "note": "GPIO16 - No PWM or I2C support"
+    },
+    "D1": {
+      "capabilities": [
+        "input",
+        "output",
+        "PWM",
+        "I2C"
+      ]
+    },
+    "D2": {
+      "capabilities": [
+        "input",
+        "output",
+        "PWM",
+        "I2C"
+      ]
+    },
+    "D3": {
+      "capabilities": [
+        "input",
+        "output",
+        "PWM"
+      ],
+      "strapping": true,
+      "note": "GPIO0 - Boot fails if pulled LOW"
+    },
+    "D4": {
+      "capabilities": [
+        "input",
+        "output",
+        "PWM"
+      ],
+      "strapping": true,
+      "note": "GPIO2 - Boot fails if pulled LOW"
+    },
+    "D5": {
+      "capabilities": [
+        "input",
+        "output",
+        "PWM",
+        "SPI"
+      ]
+    },
+    "D6": {
+      "capabilities": [
+        "input",
+        "output",
+        "PWM",
+        "SPI"
+      ]
+    },
+    "D7": {
+      "capabilities": [
+        "input",
+        "output",
+        "PWM",
+        "SPI"
+      ]
+    },
+    "D8": {
+      "capabilities": [
+        "input",
+        "output",
+        "PWM",
+        "SPI"
+      ],
+      "strapping": true,
+      "note": "GPIO15 - Boot fails if pulled HIGH"
+    },
+    "A0": {
+      "capabilities": [
+        "input",
+        "ADC"
+      ]
+    }
+  }
+}

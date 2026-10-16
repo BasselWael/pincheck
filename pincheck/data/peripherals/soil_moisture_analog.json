@@ -1,0 +1,12 @@
+{
+  "id": "soil_moisture_analog",
+  "name": "Capacitive Analog Soil Moisture Sensor",
+  "min_voltage": 3.3,
+  "max_voltage": 5.5,
+  "signals": {
+    "AOUT": {
+      "direction": "input",
+      "requires": "ADC"
+    }
+  }
+}

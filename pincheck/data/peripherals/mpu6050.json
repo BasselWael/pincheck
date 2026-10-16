@@ -1,0 +1,18 @@
+{
+  "id": "mpu6050",
+  "name": "MPU-6050 6-DOF IMU Accelerometer & Gyroscope",
+  "min_voltage": 3.0,
+  "max_voltage": 5.0,
+  "signals": {
+    "SDA": {
+      "direction": "bidirectional",
+      "requires": "I2C",
+      "bus": "I2C"
+    },
+    "SCL": {
+      "direction": "output",
+      "requires": "I2C",
+      "bus": "I2C"
+    }
+  }
+}
