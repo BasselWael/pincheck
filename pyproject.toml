@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pincheck-mcu"
+version = "0.1.0"
+description = "Static hardware pinout conflict and electrical constraint validator for microcontrollers."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+authors = [{ name = "Bassel Wael" }]
+keywords = ["microcontroller", "esp32", "arduino", "embedded", "iot", "hardware", "pinout"]
+
+[project.scripts]
+pincheck = "pincheck.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pincheck*"]
+
+[tool.setuptools.package-data]
+pincheck = ["data/boards/*.json", "data/peripherals/*.json"]

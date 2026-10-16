@@ -1,0 +1,14 @@
+{
+  "id": "hc_sr04",
+  "name": "HC-SR04 Ultrasonic",
+  "min_voltage": 4.5,
+  "max_voltage": 5.5,
+  "signals": {
+    "TRIG": {
+      "direction": "output"
+    },
+    "ECHO": {
+      "direction": "input"
+    }
+  }
+}
