@@ -1,0 +1,9 @@
+{
+  "id": "dht22",
+  "name": "DHT22 Digital and Humidity Sensor",
+  "min-voltage": 3.3,
+  "max-voltage": 5.5,
+  "signals": {
+    "DATA": { "directions": "bidirectional" }
+  }
+}
